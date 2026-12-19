@@ -1,6 +1,6 @@
 // تطبيق الجوال: الواجهة تُحفظ على الجهاز وتفتح فورًا؛ البيانات دائمًا من الخادم
-const V = 'hr-cloud-d69fed5d29';
-const PRE = ["./","./assets/tajawal-arabic-400-normal-DIMBuZnN.woff2","./assets/tajawal-latin-400-normal-BVNSOH3d.woff2","./assets/tajawal-arabic-700-normal-c-WwFYr-.woff2","./assets/tajawal-latin-700-normal-BypgxfGb.woff2","./assets/index-BWVxjSfT.css","./assets/react-D2_K7gZw.js","./assets/supabase-f4bNl52y.js","./assets/index-e-27kYtC.js","./assets/index-BZH6TDpT.js","./config.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./favicon-32.png","./icon-180.png"];
+const V = 'hr-cloud-fac643c6f7';
+const PRE = ["./","./assets/tajawal-arabic-700-normal-c-WwFYr-.woff2","./assets/tajawal-latin-700-normal-BypgxfGb.woff2","./assets/tajawal-arabic-400-normal-DIMBuZnN.woff2","./assets/tajawal-latin-400-normal-BVNSOH3d.woff2","./assets/index-DsP6pNbB.css","./assets/react-D2_K7gZw.js","./assets/supabase-f4bNl52y.js","./assets/index-C5JEmOg_.js","./assets/index-BZH6TDpT.js","./config.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./favicon-32.png","./icon-180.png"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(PRE.map(u => new Request(u, { cache: 'reload' }))))); /* بلا تفعيل فوري: النسخة الجديدة تنتظر حتى يضغط المستخدم «تحديث الآن» (UpdateNotice) */ });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('message', e => { if (e.data === 'skip') self.skipWaiting(); });
